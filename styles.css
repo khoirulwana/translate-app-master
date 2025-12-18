@@ -1,0 +1,119 @@
+body {
+  background-image: url("resources/hero_img.jpg");
+  background-size: fill;
+  background-repeat: no-repeat;
+  font-family: DM Sans, sans-serif;
+  text-align: center;
+  height: 100vh;
+  background-color: #040711;
+  color: #ffffff;
+}
+
+.translate-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+  padding: 50px;
+  text-align: left;
+}
+
+.translate-from,
+.translate-to {
+  width: 500px;
+  height: 250px;
+  background-color: #040711;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.language-selection-from {
+  width: 100%;
+  border-bottom: 1px solid green;
+  padding-bottom: 10px;
+}
+
+.language-selection-to {
+  width: 100%;
+  border-bottom: 1px solid green;
+  padding-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lang-select {
+  width: 80px;
+  background-color: #040711;
+  color: #ffffff;
+  border: none;
+}
+
+.input-text,
+.output-text {
+  width: 80%;
+  height: 150px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 16px;
+  padding: 10px;
+  resize: none;
+  background-color: #040711;
+}
+
+.char-counter {
+  width: 100%;
+  background-color: #040711;
+  color: #ffffff;
+  text-align: right;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  background-color: #040711;
+  border: 1px solid floralwhite;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+button {
+  background-color: #040711;
+  border: none;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+.action {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.action .left {
+  text-align: left;
+}
+
+.action .right {
+  text-align: right;
+}
+
+.translate-btn {
+  background-color: blue;
+  border-radius: 5px;
+  padding: 5px 10px;
+  height: 35px;
+}
+
+.sort-alfa {
+  margin-right: 5px;
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+}
