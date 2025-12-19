@@ -1,12 +1,18 @@
 body {
   background-image: url("resources/hero_img.jpg");
-  background-size: fill;
+  background-size: contain;
   background-repeat: no-repeat;
   font-family: DM Sans, sans-serif;
+  font-size: 16px;
   text-align: center;
   height: 100vh;
   background-color: #040711;
   color: #ffffff;
+}
+
+.logo {
+  width: 150px;
+  margin-top: 20px;
 }
 
 .translate-container {
@@ -22,8 +28,9 @@ body {
 .translate-from,
 .translate-to {
   width: 500px;
-  height: 250px;
+  min-height: 330px;
   background-color: #040711;
+  border: 2px solid #4b5360;
   border-radius: 10px;
   padding: 20px;
   display: flex;
@@ -48,7 +55,7 @@ body {
 .lang-select {
   width: 80px;
   background-color: #040711;
-  color: #ffffff;
+  color: #b9bbc2;
   border: none;
 }
 
@@ -59,11 +66,12 @@ body {
   border: none;
   outline: none;
   border-radius: 5px;
-  color: #ffffff;
   font-size: 16px;
+  font-weight: bold;
   padding: 10px;
   resize: none;
   background-color: #040711;
+  color: #f9fafb;
 }
 
 .char-counter {
@@ -77,8 +85,8 @@ body {
   width: 20px;
   height: 20px;
   background-color: #040711;
-  border: 1px solid floralwhite;
-  border-radius: 5px;
+  border: 2px solid #4b5360;
+  border-radius: 10px;
   padding: 5px;
 }
 
@@ -86,7 +94,15 @@ button {
   background-color: #040711;
   border: none;
   cursor: pointer;
-  color: #ffffff;
+  color: #b9bbc2;
+  padding: 8px;
+}
+
+button:active {
+  transform: scale(0.95);
+  font-weight: bold;
+  background-color: #212936cc;
+  border-radius: 5px;
 }
 
 .action {
@@ -105,7 +121,8 @@ button {
 }
 
 .translate-btn {
-  background-color: blue;
+  background-color: #273fa9;
+  color: #ffffff;
   border-radius: 5px;
   padding: 5px 10px;
   height: 35px;
